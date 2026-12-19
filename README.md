@@ -30,13 +30,14 @@
 
 ## Typefaces to build on
 
-Three original typefaces come with the app, free to install, and the [website](https://lansdownfoundry.thechels.uk/) is set entirely in them:
+Four original typefaces come with the app to start from, and the [website](https://lansdownfoundry.thechels.uk/) shows each in its own type:
 
 | Typeface | Style | Weights |
 |---|---|---|
 | **Suffolks** | A warm book serif drawn with a broad pen, with bracketed serifs and ball ends. Named after the Suffolks in Cheltenham. | Regular, Bold |
 | **Battledown** | A clean, rounded sans drawn with a round pen. Friendly and even, from captions to headlines. | Regular, Bold |
 | **Leckhampton** | A sturdy slab serif with square, heavy serifs. Built to be seen from across the room. | Regular |
+| **Prestbury** | A joined-up script drawn with a round pen, its lowercase letters linked as you write. Named after Prestbury, on the edge of Cheltenham. | Regular |
 
 Or begin from scratch, with just the guide lines and a font of only what you draw.
 
@@ -45,11 +46,10 @@ Or begin from scratch, with just the guide lines and a font of only what you dra
   <img src="images/mac-editor.jpg" alt="Lansdown Foundry's glyph editor on Mac" width="400">
 </p>
 
-## One purchase, iPad and Mac
+## iPad and Mac
 
-Lansdown Foundry is a universal purchase. Buy it once and get it on iPad and Mac, with your fonts kept in step through iCloud Drive and available in the Files app. On Mac, draw with a mouse, a trackpad or a graphics tablet.
+Lansdown Foundry runs on iPad and Mac, with your fonts kept in step through iCloud Drive and available in the Files app. On Mac, draw with a mouse, a trackpad or a graphics tablet.
 
-- **£19.99**, paid up front: no in-app purchases, no subscription, everything unlocked, including export
 - iPad with Apple Pencil, iPadOS 18 or later
 - Mac with Apple silicon
 

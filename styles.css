@@ -3,12 +3,13 @@
 @font-face{font-family:"Battledown";src:url("fonts/Battledown-Regular.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
 @font-face{font-family:"Battledown";src:url("fonts/Battledown-Bold.woff2") format("woff2");font-weight:700;font-style:normal;font-display:swap}
 @font-face{font-family:"Leckhampton";src:url("fonts/Leckhampton-Regular.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Prestbury";src:url("fonts/Prestbury-Regular.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
 
 :root{
   color-scheme:dark;
   --plum-top:#522538;--plum-bot:#3D1A2A;--card:rgba(255,255,255,.055);--line:rgba(201,153,78,.28);
   --gold:#B0823C;--gold-lt:#d9ab62;--cream:#f4ead9;--muted:#cdb9bf;
-  --suffolks:"Suffolks",Georgia,serif;--battledown:"Battledown","Avenir Next",system-ui,sans-serif;--leck:"Leckhampton","Rockwell",Georgia,serif;
+  --suffolks:"Suffolks",Georgia,serif;--battledown:"Battledown","Avenir Next",system-ui,sans-serif;--leck:"Leckhampton","Rockwell",Georgia,serif;--prest:"Prestbury","Snell Roundhand",cursive;
   --body:-apple-system,BlinkMacSystemFont,"Avenir Next","Segoe UI",system-ui,sans-serif;
 }
 @media (prefers-color-scheme:dark){:root{--plum-top:#2A131F;--plum-bot:#170A10;--gold:#C9994E;--gold-lt:#e0b673;--card:rgba(255,255,255,.04)}}
@@ -56,7 +57,7 @@ h2.serif{font-family:var(--suffolks);font-weight:700}
 .feature h3{font-family:var(--battledown);font-weight:700;font-size:21px;margin:8px 0 10px;line-height:1.2}
 .feature p{margin:0;color:var(--muted);font-size:16px}
 .num{font-family:var(--leck);color:var(--gold);font-size:15px;letter-spacing:.1em}
-.specimens{display:grid;grid-template-columns:repeat(3,1fr);gap:0 20px;align-items:stretch}
+.specimens{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;align-items:stretch}
 .specimen{display:grid;grid-row:span 5;grid-template-rows:subgrid;row-gap:0;padding:28px;border:1px solid var(--line);border-radius:20px;background:var(--card);min-width:0}
 .specimen h3{font-size:44px;line-height:1.05;margin-bottom:10px;color:var(--cream)}
 .specimen .eyebrow{margin-bottom:8px;font-size:11px}
@@ -73,6 +74,7 @@ h2.serif{font-family:var(--suffolks);font-weight:700}
 .suffolks h3,.suffolks .aa,.suffolks .pangram,.suffolks .glyphs,.suffolks .w-sample{font-family:var(--suffolks)}
 .battledown h3,.battledown .aa,.battledown .pangram,.battledown .glyphs,.battledown .w-sample{font-family:var(--battledown)}
 .leckhampton h3,.leckhampton .aa,.leckhampton .pangram,.leckhampton .glyphs,.leckhampton .w-sample{font-family:var(--leck)}
+.prestbury h3,.prestbury .aa,.prestbury .pangram,.prestbury .glyphs,.prestbury .w-sample{font-family:var(--prest)}
 .suffolks h3,.battledown h3{font-weight:700}
 .specimen h3,.aa{font-weight:400}.suffolks h3,.battledown h3{font-weight:700}
 .blank-note{margin-top:28px;font-family:var(--suffolks);font-size:24px;color:var(--muted)}

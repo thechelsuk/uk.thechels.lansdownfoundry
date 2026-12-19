@@ -7,9 +7,9 @@ Available now on the App Store for iPad and Mac.
 Key facts:
 
 - Platform: iPad with Apple Pencil (iPadOS 18 or later) and Mac with Apple silicon; universal purchase
-- Price: £19.99, paid once; no in-app purchases, no subscription
+- Price: see the App Store listing
 - Privacy: no account, no ads, nothing collected; fonts sync through the user's own iCloud Drive
-- Included typefaces: Suffolks (book serif), Battledown (rounded sans) and Leckhampton (slab serif)
+- Included typefaces: Suffolks (book serif), Battledown (rounded sans), Leckhampton (slab serif) and Prestbury (joined-up script)
 - Developer: Mat Benfield (thechelsuk), made in the UK
 
 ## Links
@@ -43,10 +43,6 @@ TrueType (TTF) to install on any computer, and WOFF and WOFF2 for websites. You 
 ### Do I need to know about type design?
 
 No. Start from a stencil and trace. The app handles the technical side: metrics, kerning, weights and italics.
-
-### How much does it cost?
-
-£19.99, paid once. One purchase covers iPad and Mac, with no in-app purchases and no subscription.
 
 ### What do I need?
 
