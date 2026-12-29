@@ -102,6 +102,9 @@ h2.serif{font-family:var(--suffolks);font-weight:700}
 .site-footer{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 28px;padding:28px 0 40px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
 .footer-brand{font-size:18px;color:var(--cream)}
 .footer-links{display:flex;gap:22px}
+.listing{flex-basis:100%;margin:0}
+.listing a{display:inline-block}
+.listing img{display:block}
 @media (max-width:960px){
   .specimen{margin-bottom:20px}
   .hero{grid-template-columns:1fr}
