@@ -55,7 +55,7 @@ Lansdown Foundry runs on iPad and Mac, with your fonts kept in step through iClo
 
 ## Private by design
 
-No account. No ads. Nothing collected. Your fonts are stored on your iPad and Mac and synced through your own iCloud Drive. We never see them. Read the [privacy policy](https://thechels.uk/app/privacy).
+No account. No ads. Nothing collected. Your fonts are stored on your iPad and Mac and synced through your own iCloud Drive. We never see them. Read the [privacy policy](https://privacy.thechels.uk/).
 
 ## FAQ
 
